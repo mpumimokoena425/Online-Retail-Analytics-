@@ -1,0 +1,20 @@
+Dimension,Indicator,Result
+Commercial,Gross Sales (£),10642110.804
+Commercial,Total Orders,19960
+Commercial,Average Order Value (£),533.1718839679359
+Commercial,Median Order Value (£),303.3
+Commercial,Order Value Skewness,51.07776894502652
+Temporal,Peak Complete Month,2011-11
+Temporal,Peak Monthly Revenue (£),1503866.78
+Geographical,UK Revenue Share (%),84.58607751590557
+Merchandise,Leading Merchandise,REGENCY CAKESTAND 3 TIER
+Merchandise,Leading Merchandise Revenue (£),174156.54
+Customer,Identified Customers,4338
+Customer,Repeat Customer Rate (%),65.58321807284463
+Customer,Gini Coefficient,0.7157897322762445
+Customer,Customers Generating 80% of Revenue (%),26.0488704472107
+Machine Learning,Selected Clusters,2
+Machine Learning,Silhouette Score,0.43250906819167395
+Machine Learning,Leading Customer Segment,C0 - Champions
+Machine Learning,Leading Segment Revenue Share (%),85.12922213528428
+Retention,Month 1 Retention (%),23.65374937091092

@@ -1,0 +1,23 @@
+Dashboard,Traces,HTML File
+Executive Kpis,12,executive_kpis.html
+Monthly Performance,4,monthly_performance.html
+Daily Performance,3,daily_performance.html
+Purchasing Activity,1,purchasing_activity.html
+Product Rankings,3,product_rankings.html
+Product Portfolio,1,product_portfolio.html
+Product Concentration,3,product_concentration.html
+Geographical Sales,1,geographical_sales.html
+Market Contribution,1,market_contribution.html
+International Markets,1,international_markets.html
+Customer Behaviour,2,customer_behaviour.html
+Customer Concentration,3,customer_concentration.html
+Customer Pca,2,customer_pca.html
+Customer Rfm 3D,2,customer_rfm_3d.html
+Segment Contribution,2,segment_contribution.html
+Bootstrap Intervals,1,bootstrap_intervals.html
+Market Statistics,2,market_statistics.html
+Hypothesis Evidence,1,hypothesis_evidence.html
+Cohort Retention,1,cohort_retention.html
+Weighted Retention,2,weighted_retention.html
+Integrated Executive Dashboard,11,integrated_executive_dashboard.html
+Revenue Risk Scenarios,2,revenue_risk_scenarios.html

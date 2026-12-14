@@ -1,0 +1,9 @@
+Metric,Value
+Baseline Conversion (%),10.0
+Target Conversion (%),15.0
+Absolute Improvement (pp),4.999999999999999
+Cohen h,0.15189772139085922
+Significance Level,0.05
+Target Power (%),80.0
+Customers per Group,681.0
+Total Required Customers,1362.0
