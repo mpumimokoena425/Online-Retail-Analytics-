@@ -52,15 +52,16 @@ business intelligence dashboards.
 - Revenue sensitivity analysis
 - Experimental design and statistical power
 
-## Interactive Dashboards
+## Live Interactive Dashboards 
 
-The project includes 22 interactive
-Plotly dashboards covering commercial performance,
-statistical evidence and customer intelligence.
-
-- [Dashboard Gallery](dashboards/index.html)
-- [Executive Dashboard](online_retail_executive_dashboard.html)
+Explore the commercial performance, statistical findings
+and customer intelligence through 22 interactive
+Plotly dashboards.
+ 
+- [Launch Dashboard Gallery](https://mpumimokoena425.github.io/Online-Retail-Analytics-/dashboards/)
+- [Launch Executive Dashboard](https://mpumimokoena425.github.io/Online-Retail-Analytics-/online_retail_executive_dashboard.html)
 - [Executive Summary](executive_summary.md)
+- [Complete Analytical Notebook](notebook/online-retail-analytics.ipynb)
 
 ## Technologies
 
